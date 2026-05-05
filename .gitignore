@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Model weights (large binary files - download separately)
+*.pt
+*.pth
+*.onnx
+*.weights
+# Exception: keep the README that documents where to place models
+!models/README.md
+
+# Output files
+output/
+*.pdf.redacted.*
+audit_*.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Streamlit
+.streamlit/
+
+# Temp / test artifacts
+tmp/
+temp/
+*.tmp
+
+# Env files
+.env
+.env.*
